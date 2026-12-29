@@ -1,11 +1,11 @@
 # Sentiment Analysis: Analyzing Canadian Political Discourse on Reddit in Real Time (ETL)
 
+![Canadian politics sentiment: the Power BI dashboard comparing Reddit posts about the Trudeau and Poilievre governments](images/banner.png)
+
+![How it works: Reddit, Lambda extraction, S3, Lambda cleaning and scoring, S3, Glue crawler, Athena, Power BI](images/how-it-works.png)
+
 ### Overview 
 Welcome to the GitHub repository for the Reddit Sentiment Tracker: Canadian Politics Edition project. This end-to-end Sentiment Analysis project focuses on Canadian politics, analyzing sentiment from Reddit posts related to the Trudeau and Poilievre governments.
-
-<p float="left">
-  <img src="https://github.com/yashspatel/canadian-politics-sentiment-analysis/blob/main/ETL%20flow.jpg" width="300" />
-</p>
 
 ### Key Features
 Live Data Fetching: The project is designed to fetch live data, ensuring that sentiment analysis is continually updated to reflect the most recent opinions on Reddit.
